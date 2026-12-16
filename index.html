@@ -327,10 +327,11 @@
                 <!-- Main Project: CatTicket (開発中) -->
                 <div
                     class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm mb-8 border border-outline-variant/10">
-                    <div class="grid grid-cols-1 lg:grid-cols-5">
+                    <!-- モバイル: 2つの列を display:contents にして order で並べ替え（PC は従来の2列） -->
+                    <div class="flex flex-col gap-6 py-8 lg:py-0 lg:gap-0 lg:grid lg:grid-cols-5">
                         <!-- Left: Screenshots + Development Status -->
-                        <div class="lg:col-span-3 p-8 lg:p-10 flex flex-col justify-center gap-6">
-                            <div class="space-y-4">
+                        <div class="contents lg:flex lg:col-span-3 lg:p-10 lg:flex-col lg:justify-center lg:gap-6">
+                            <div class="order-2 lg:order-none px-8 lg:px-0 space-y-4">
                                 <a href="catticket_map.webp" target="_blank" rel="noopener noreferrer"
                                     class="block rounded-xl overflow-hidden shadow-lg border border-outline-variant/20">
                                     <img src="catticket_map.webp" loading="lazy" width="2000" height="1250"
@@ -354,7 +355,7 @@
                                     人気・トレンド（開発中の画面。クリックで拡大）</p>
                             </div>
                             <div
-                                class="rounded-xl border border-outline-variant/20 bg-surface-container-low dark:bg-slate-900 p-6 sm:p-8 font-body space-y-6">
+                                class="order-4 lg:order-none mx-8 lg:mx-0 rounded-xl border border-outline-variant/20 bg-surface-container-low dark:bg-slate-900 p-6 sm:p-8 font-body space-y-6">
                                 <div>
                                     <h4 class="font-headline font-bold text-lg text-on-surface mb-2" data-lang="ko">개발 현황</h4>
                                     <h4 class="font-headline font-bold text-lg text-on-surface mb-2" data-lang="ja">開発状況</h4>
@@ -411,8 +412,9 @@
                             </div>
                         </div>
                         <!-- Right: Text Section -->
-                        <div class="lg:col-span-2 p-8 lg:p-10 border-l border-outline-variant/10 flex flex-col">
-                            <div class="mb-6">
+                        <div
+                            class="contents lg:flex lg:col-span-2 lg:p-10 lg:border-l border-outline-variant/10 lg:flex-col">
+                            <div class="order-1 lg:order-none px-8 lg:px-0 lg:mb-6">
                                 <div class="flex flex-wrap items-center gap-3 mb-2">
                                     <h3 class="font-headline font-bold text-3xl">CatTicket (キャットチケット)</h3>
                                     <span
@@ -428,7 +430,7 @@
                                     <span data-lang="ja">ソウルの公演情報を地図で探せるWebサービス | 2026.10 ~ 開発中 | 個人開発</span>
                                 </p>
                             </div>
-                            <div class="space-y-3 flex-grow font-body">
+                            <div class="order-3 lg:order-none px-8 lg:px-0 space-y-3 font-body">
                                 <div
                                     class="p-4 bg-white dark:bg-slate-900 border border-outline-variant/20 hover:border-primary/50 dark:hover:border-sky-500/50 rounded-xl hover:shadow-lg hover:-translate-y-1 dark:hover:bg-slate-800 transition-all duration-200">
                                     <div class="flex items-center gap-2 mb-1"><span class="text-xl">🗺️</span>
@@ -472,24 +474,27 @@
                                         設計・実装・テスト・レビューを役割ごとに定義したAIエージェント（Claude Code）が担当し、私は要件の決定・レビュー・マージを担当</p>
                                 </div>
                             </div>
-                            <div class="mt-6 flex flex-wrap gap-2">
-                                <span class="tech-tag">Java 21</span>
-                                <span class="tech-tag">Spring Boot 4.1</span>
-                                <span class="tech-tag">MyBatis</span>
-                                <span class="tech-tag">MySQL 8.4</span>
-                                <span class="tech-tag">Angular 22</span>
-                                <span class="tech-tag">TypeScript</span>
-                                <span class="tech-tag">Docker Compose</span>
-                                <span class="tech-tag">GitHub Actions</span>
-                                <span class="tech-tag">Claude Code</span>
-                            </div>
-                            <div class="flex flex-col sm:flex-row gap-4 mt-8 w-full">
-                                <a class="flex-1 h-[50px] flex items-center justify-center gap-2 bg-[#1B2A4A] hover:bg-slate-800 text-white font-bold rounded-xl shadow-sm hover:shadow-md transition-all uppercase text-sm tracking-wide"
-                                    href="https://github.com/YoonByungjin/catticket" target="_blank"
-                                    rel="noopener noreferrer">
-                                    <i class="fab fa-github text-lg"></i>
-                                    <span>GitHub</span>
-                                </a>
+                            <div class="order-5 lg:order-none px-8 lg:px-0 lg:mt-6">
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="tech-tag">Java 21</span>
+                                    <span class="tech-tag">Spring Boot 4.1</span>
+                                    <span class="tech-tag">MyBatis</span>
+                                    <span class="tech-tag">MySQL 8.4</span>
+                                    <span class="tech-tag">Angular 22</span>
+                                    <span class="tech-tag">TypeScript</span>
+                                    <span class="tech-tag">Google Maps API</span>
+                                    <span class="tech-tag">Docker Compose</span>
+                                    <span class="tech-tag">GitHub Actions</span>
+                                    <span class="tech-tag">Claude Code</span>
+                                </div>
+                                <div class="flex flex-col sm:flex-row gap-4 mt-8 w-full">
+                                    <a class="flex-1 h-[50px] flex items-center justify-center gap-2 bg-[#1B2A4A] hover:bg-slate-800 text-white font-bold rounded-xl shadow-sm hover:shadow-md transition-all uppercase text-sm tracking-wide"
+                                        href="https://github.com/YoonByungjin/catticket" target="_blank"
+                                        rel="noopener noreferrer">
+                                        <i class="fab fa-github text-lg"></i>
+                                        <span>GitHub</span>
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </div>
