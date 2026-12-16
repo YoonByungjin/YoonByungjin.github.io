@@ -235,13 +235,28 @@
                     <div class="h-1 w-24 bg-primary rounded-full"></div>
                 </div>
                 <div class="timeline-container relative border-l border-outline-variant/30 ml-4 md:ml-32 space-y-16">
-                    <!-- Item 1 (진행중) -->
+                    <!-- Item 0 (진행중): CatTicket -->
                     <div class="timeline-item relative pl-12 group">
                         <div
                             class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-primary ring-4 ring-primary/20 dot-pulse">
                         </div>
                         <span
-                            class="absolute -left-36 top-0 hidden md:block font-bold text-primary text-sm whitespace-nowrap">2025.09
+                            class="absolute -left-36 top-0 hidden md:block font-bold text-primary text-sm whitespace-nowrap"><span
+                                data-lang="ko">2026.10 ~ 현재</span><span data-lang="ja">2026.10 ~ 現在</span></span>
+                        <div class="pl-0 group-hover:pl-2 transition-all duration-300">
+                            <h3 class="font-headline font-bold text-xl mb-2" data-lang="ko">개인 개발 CatTicket</h3>
+                            <h3 class="font-headline font-bold text-xl mb-2" data-lang="ja">個人開発 CatTicket</h3>
+                            <p class="text-on-surface-variant" data-lang="ko">서울 공연 정보를 지도로 찾는 웹 서비스 (개발 중)</p>
+                            <p class="text-on-surface-variant" data-lang="ja">ソウルの公演情報を地図で探せるWebサービス（開発中）</p>
+                        </div>
+                    </div>
+                    <!-- Item 1 -->
+                    <div class="timeline-item relative pl-12 group">
+                        <div
+                            class="absolute -left-[6px] top-1 w-3 h-3 rounded-full border-2 border-primary bg-background group-hover:bg-primary transition-colors duration-300">
+                        </div>
+                        <span
+                            class="absolute -left-36 top-0 hidden md:block font-bold text-slate-400 text-sm whitespace-nowrap">2025.09
                             ~ 2026.04</span>
                         <div class="pl-0 group-hover:pl-2 transition-all duration-300">
                             <h3 class="font-headline font-bold text-xl mb-2" data-lang="ko">웹 개발 및 프로젝트 과정 수료</h3>
@@ -309,6 +324,177 @@
                         Projects</h2>
                     <div class="h-1 w-24 bg-primary rounded-full"></div>
                 </div>
+                <!-- Main Project: CatTicket (開発中) -->
+                <div
+                    class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm mb-8 border border-outline-variant/10">
+                    <div class="grid grid-cols-1 lg:grid-cols-5">
+                        <!-- Left: Screenshots + Development Status -->
+                        <div class="lg:col-span-3 p-8 lg:p-10 flex flex-col justify-center gap-6">
+                            <div class="space-y-4">
+                                <a href="catticket_map.webp" target="_blank" rel="noopener noreferrer"
+                                    class="block rounded-xl overflow-hidden shadow-lg border border-outline-variant/20">
+                                    <img src="catticket_map.webp" loading="lazy" width="2000" height="1250"
+                                        alt="CatTicket 地図・検索画面のスクリーンショット" class="w-full h-auto block" />
+                                </a>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <a href="catticket_detail.webp" target="_blank" rel="noopener noreferrer"
+                                        class="block rounded-xl overflow-hidden shadow-md border border-outline-variant/20">
+                                        <img src="catticket_detail.webp" loading="lazy" width="2000" height="1250"
+                                            alt="CatTicket 公演詳細画面のスクリーンショット" class="w-full h-auto block" />
+                                    </a>
+                                    <a href="catticket_trend.webp" target="_blank" rel="noopener noreferrer"
+                                        class="block rounded-xl overflow-hidden shadow-md border border-outline-variant/20">
+                                        <img src="catticket_trend.webp" loading="lazy" width="2000" height="1250"
+                                            alt="CatTicket 人気・トレンド画面のスクリーンショット" class="w-full h-auto block" />
+                                    </a>
+                                </div>
+                                <p class="text-xs text-on-surface-variant text-center" data-lang="ko">지도·검색 / 공연 상세 /
+                                    인기·트렌드 (개발 중 화면, 클릭하면 크게 보기)</p>
+                                <p class="text-xs text-on-surface-variant text-center" data-lang="ja">地図・検索 / 公演詳細 /
+                                    人気・トレンド（開発中の画面。クリックで拡大）</p>
+                            </div>
+                            <div
+                                class="rounded-xl border border-outline-variant/20 bg-surface-container-low dark:bg-slate-900 p-6 sm:p-8 font-body space-y-6">
+                                <div>
+                                    <h4 class="font-headline font-bold text-lg text-on-surface mb-2" data-lang="ko">개발 현황</h4>
+                                    <h4 class="font-headline font-bold text-lg text-on-surface mb-2" data-lang="ja">開発状況</h4>
+                                    <p class="text-sm text-on-surface-variant leading-relaxed" data-lang="ko">2025년에
+                                        Django로 만든 첫 버전을 바탕으로 기획·설계부터 다시 만들고 있습니다.</p>
+                                    <p class="text-sm text-on-surface-variant leading-relaxed" data-lang="ja">
+                                        2025年にDjangoで作成した初期版をもとに、企画・設計からやり直しています。</p>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold text-primary dark:text-sky-400 uppercase tracking-wider mb-2"
+                                        data-lang="ko">개발 공정</p>
+                                    <p class="text-xs font-bold text-primary dark:text-sky-400 uppercase tracking-wider mb-2"
+                                        data-lang="ja">開発工程</p>
+                                    <p class="text-sm text-on-surface leading-relaxed" data-lang="ko">기획 → 요건정의 → 기본설계 →
+                                        상세설계 → 구현 → 테스트 → 릴리스</p>
+                                    <p class="text-sm text-on-surface leading-relaxed" data-lang="ja">企画 → 要件定義 → 基本設計 →
+                                        詳細設計 → 実装 → テスト → リリース</p>
+                                    <p class="text-xs text-on-surface-variant mt-1" data-lang="ko">각 공정의 끝에 리뷰 관문</p>
+                                    <p class="text-xs text-on-surface-variant mt-1" data-lang="ja">各工程の最後にレビューの関門</p>
+                                </div>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                    <div
+                                        class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-emerald-600/30">
+                                        <p class="text-sm font-bold text-emerald-700 dark:text-emerald-400 mb-2"
+                                            data-lang="ko">✅ 완성된 것</p>
+                                        <p class="text-sm font-bold text-emerald-700 dark:text-emerald-400 mb-2"
+                                            data-lang="ja">✅ できたもの</p>
+                                        <p class="text-sm text-on-surface-variant leading-relaxed" data-lang="ko">지도·검색과
+                                            공연 상세<br>인기 순위·인기 급상승·장르별 트렌드<br>공연 데이터의 일간 수집과 번역<br>역·물품보관함 가져오기</p>
+                                        <p class="text-sm text-on-surface-variant leading-relaxed" data-lang="ja">
+                                            地図・検索と公演詳細<br>人気順位・人気急上昇・ジャンル別トレンド<br>公演データの日次収集と翻訳<br>駅・コインロッカーの取り込み
+                                        </p>
+                                    </div>
+                                    <div
+                                        class="p-4 rounded-xl bg-white dark:bg-slate-800 border border-amber-500/40">
+                                        <p class="text-sm font-bold text-amber-700 dark:text-amber-400 mb-2"
+                                            data-lang="ko">⏳ 앞으로 할 것</p>
+                                        <p class="text-sm font-bold text-amber-700 dark:text-amber-400 mb-2"
+                                            data-lang="ja">⏳ これから</p>
+                                        <p class="text-sm text-on-surface-variant leading-relaxed" data-lang="ko">
+                                            인증<br>계정·즐겨찾기·리뷰<br>관리자 화면<br>테스트 공정<br>공개</p>
+                                        <p class="text-sm text-on-surface-variant leading-relaxed" data-lang="ja">
+                                            認証<br>アカウント・お気に入り・レビュー<br>管理者の画面<br>テスト工程<br>公開</p>
+                                    </div>
+                                </div>
+                                <div class="border-t border-outline-variant/20 pt-4">
+                                    <p class="text-sm text-on-surface-variant leading-relaxed" data-lang="ko">📄 설계서
+                                        (기획서·요건정의서·화면·API·테이블·배치·클래스·UI 디자인 가이드), 기술 선정 기록(ADR) 18건, Issue·PR 단위
+                                        개발, GitHub Actions CI (Backend build &amp; test / Frontend test &amp; build)</p>
+                                    <p class="text-sm text-on-surface-variant leading-relaxed" data-lang="ja">📄
+                                        設計書（企画書・要件定義書・画面・API・テーブル・バッチ・クラス・UIデザインガイド）、技術選定記録（ADR）18件、Issue・PR単位の開発、GitHub
+                                        Actions CI（Backend build &amp; test／Frontend test &amp; build）</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Right: Text Section -->
+                        <div class="lg:col-span-2 p-8 lg:p-10 border-l border-outline-variant/10 flex flex-col">
+                            <div class="mb-6">
+                                <div class="flex flex-wrap items-center gap-3 mb-2">
+                                    <h3 class="font-headline font-bold text-3xl">CatTicket (キャットチケット)</h3>
+                                    <span
+                                        class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300 text-xs font-bold">
+                                        <span class="w-2 h-2 rounded-full bg-amber-500 dot-pulse"></span>
+                                        <span data-lang="ko">개발 중</span>
+                                        <span data-lang="ja">開発中</span>
+                                    </span>
+                                </div>
+                                <p
+                                    class="font-body text-slate-600 dark:text-slate-400 text-sm font-medium border-b border-outline-variant/10 pb-4">
+                                    <span data-lang="ko">서울 공연 정보를 지도로 찾는 웹 서비스 | 2026.10 ~ 개발 중 | 개인 개발</span>
+                                    <span data-lang="ja">ソウルの公演情報を地図で探せるWebサービス | 2026.10 ~ 開発中 | 個人開発</span>
+                                </p>
+                            </div>
+                            <div class="space-y-3 flex-grow font-body">
+                                <div
+                                    class="p-4 bg-white dark:bg-slate-900 border border-outline-variant/20 hover:border-primary/50 dark:hover:border-sky-500/50 rounded-xl hover:shadow-lg hover:-translate-y-1 dark:hover:bg-slate-800 transition-all duration-200">
+                                    <div class="flex items-center gap-2 mb-1"><span class="text-xl">🗺️</span>
+                                        <h4 class="font-bold text-on-surface" data-lang="ko">지도·검색·공연 상세</h4>
+                                        <h4 class="font-bold text-on-surface" data-lang="ja">地図・検索・公演詳細</h4>
+                                    </div>
+                                    <p class="text-sm text-on-surface-variant pl-8" data-lang="ko">Google Maps JavaScript
+                                        API로 공연·공연장을 지도에 표시, 검색과 공연 상세</p>
+                                    <p class="text-sm text-on-surface-variant pl-8" data-lang="ja">Google Maps JavaScript
+                                        APIで公演・会場を地図に表示、検索と公演詳細</p>
+                                </div>
+                                <div
+                                    class="p-4 bg-white dark:bg-slate-900 border border-outline-variant/20 hover:border-primary/50 dark:hover:border-sky-500/50 rounded-xl hover:shadow-lg hover:-translate-y-1 dark:hover:bg-slate-800 transition-all duration-200">
+                                    <div class="flex items-center gap-2 mb-1"><span class="text-xl">🔄</span>
+                                        <h4 class="font-bold text-on-surface" data-lang="ko">데이터 자동 수집</h4>
+                                        <h4 class="font-bold text-on-surface" data-lang="ja">データ自動収集</h4>
+                                    </div>
+                                    <p class="text-sm text-on-surface-variant pl-8" data-lang="ko">KOPIS Open API에서 일간
+                                        배치로 수집하고 Azure AI Translator로 번역. API 차단에 대비해 호출 횟수 상한·차단 감지와 중지·중간부터 재개를 설계</p>
+                                    <p class="text-sm text-on-surface-variant pl-8" data-lang="ja">KOPIS Open
+                                        APIから日次バッチで収集し、Azure AI Translatorで翻訳。APIの遮断に備え、呼び出し回数の上限・遮断の検知と停止・途中からの再開を設計</p>
+                                </div>
+                                <div
+                                    class="p-4 bg-white dark:bg-slate-900 border border-outline-variant/20 hover:border-primary/50 dark:hover:border-sky-500/50 rounded-xl hover:shadow-lg hover:-translate-y-1 dark:hover:bg-slate-800 transition-all duration-200">
+                                    <div class="flex items-center gap-2 mb-1"><span class="text-xl">📊</span>
+                                        <h4 class="font-bold text-on-surface" data-lang="ko">인기·트렌드</h4>
+                                        <h4 class="font-bold text-on-surface" data-lang="ja">人気・トレンド</h4>
+                                    </div>
+                                    <p class="text-sm text-on-surface-variant pl-8" data-lang="ko">인기 순위·인기 급상승·장르별 트렌드</p>
+                                    <p class="text-sm text-on-surface-variant pl-8" data-lang="ja">人気順位・人気急上昇・ジャンル別トレンド</p>
+                                </div>
+                                <div
+                                    class="p-4 bg-white dark:bg-slate-900 border border-outline-variant/20 hover:border-primary/50 dark:hover:border-sky-500/50 rounded-xl hover:shadow-lg hover:-translate-y-1 dark:hover:bg-slate-800 transition-all duration-200">
+                                    <div class="flex items-center gap-2 mb-1"><span class="text-xl">🤖</span>
+                                        <h4 class="font-bold text-on-surface" data-lang="ko">AI 에이전트 개발 프로세스</h4>
+                                        <h4 class="font-bold text-on-surface" data-lang="ja">AIエージェント開発プロセス</h4>
+                                    </div>
+                                    <p class="text-sm text-on-surface-variant pl-8" data-lang="ko">설계·구현·테스트·리뷰는 역할별로
+                                        정의한 AI 에이전트(Claude Code)가 맡고, 저는 요건 결정·리뷰·머지를 담당</p>
+                                    <p class="text-sm text-on-surface-variant pl-8" data-lang="ja">
+                                        設計・実装・テスト・レビューを役割ごとに定義したAIエージェント（Claude Code）が担当し、私は要件の決定・レビュー・マージを担当</p>
+                                </div>
+                            </div>
+                            <div class="mt-6 flex flex-wrap gap-2">
+                                <span class="tech-tag">Java 21</span>
+                                <span class="tech-tag">Spring Boot 4.1</span>
+                                <span class="tech-tag">MyBatis</span>
+                                <span class="tech-tag">MySQL 8.4</span>
+                                <span class="tech-tag">Angular 22</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Docker Compose</span>
+                                <span class="tech-tag">GitHub Actions</span>
+                                <span class="tech-tag">Claude Code</span>
+                            </div>
+                            <div class="flex flex-col sm:flex-row gap-4 mt-8 w-full">
+                                <a class="flex-1 h-[50px] flex items-center justify-center gap-2 bg-[#1B2A4A] hover:bg-slate-800 text-white font-bold rounded-xl shadow-sm hover:shadow-md transition-all uppercase text-sm tracking-wide"
+                                    href="https://github.com/YoonByungjin/catticket" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <i class="fab fa-github text-lg"></i>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Main Project: KUMO -->
                 <div
                     class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm mb-8 border border-outline-variant/10">
@@ -589,6 +775,10 @@
                             <span
                                 class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">Spring
                                 Security</span>
+                            <span
+                                class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">MyBatis</span>
+                            <span
+                                class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">Flyway</span>
                         </div>
                     </div>
                     <!-- Frontend -->
@@ -606,6 +796,10 @@
                                 class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">HTML/CSS</span>
                             <span
                                 class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">Thymeleaf</span>
+                            <span
+                                class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">Angular</span>
+                            <span
+                                class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">TypeScript</span>
                         </div>
                     </div>
                     <!-- Data/AI -->
@@ -643,6 +837,12 @@
                             <span
                                 class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">Oracle
                                 SQL</span>
+                            <span
+                                class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">Docker</span>
+                            <span
+                                class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">GitHub Actions</span>
+                            <span
+                                class="px-4 py-2 bg-secondary-container text-on-secondary-container rounded-full text-sm font-semibold hover:-translate-y-1 hover:shadow-md transition-all duration-200 cursor-default">Claude Code</span>
                         </div>
                     </div>
                 </div>
